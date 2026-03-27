@@ -3,16 +3,20 @@ address = "0.0.0.0:10000"
 admin_username = "admin"
 admin_password = "listmonk"
 
-# Root URL - update this with your Render URL or custom domain
+# Root URL - will be your Render URL or custom domain
 root_url = "https://listmonk.onrender.com"
 
+# Database - Render provides DATABASE_URL, we'll parse it
+# Leave these as placeholders, they'll be overridden by env vars
 [db]
-host = "localhost"
+host = ""
 port = 5432
-user = "listmonk"
-password = "listmonk"
-database = "listmonk"
-ssl_mode = "disable"
+user = ""
+password = ""
+database = ""
+ssl_mode = "require"
 max_open = 25
 max_idle = 25
 max_lifetime = "300s"
+
+# SMTP - Configure this after deployment in Listmonk UI
