@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: listmonk
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health

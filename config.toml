@@ -1,0 +1,18 @@
+[app]
+address = "0.0.0.0:10000"
+admin_username = "admin"
+admin_password = "listmonk"
+
+# Root URL - update this with your Render URL or custom domain
+root_url = "https://listmonk.onrender.com"
+
+[db]
+host = "localhost"
+port = 5432
+user = "listmonk"
+password = "listmonk"
+database = "listmonk"
+ssl_mode = "disable"
+max_open = 25
+max_idle = 25
+max_lifetime = "300s"
